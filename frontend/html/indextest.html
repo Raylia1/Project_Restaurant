@@ -1,3 +1,88 @@
-<!-- Test automatic deployment to new EC2 -->
- <!-- Test automatic deployment to new EC2 -->
-  
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant - Deployment Test</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #141e30, #243b55);
+            color: white;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 500px;
+            padding: 40px 25px;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            margin-bottom: 10px;
+            color: #facc15;
+        }
+
+        p {
+            color: #e5e7eb;
+            line-height: 1.6;
+        }
+
+        .status {
+            display: inline-block;
+            margin: 15px 0;
+            padding: 10px 20px;
+            color: #14532d;
+            background: #86efac;
+            border-radius: 30px;
+            font-weight: bold;
+        }
+
+        .version {
+            margin-top: 20px;
+            padding: 12px;
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 8px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Restaurant Deployment Test</h1>
+
+        <p>
+            Halaman ini digunakan untuk menguji
+            pembaruan aplikasi secara otomatis
+            menggunakan GitHub Actions dan Docker.
+        </p>
+
+        <div class="status">
+            DEPLOYMENT BERHASIL
+        </div>
+
+        <div class="version">
+            <strong>Version:</strong> Automatic Update Test 1.0
+            <br>
+            <strong>Method:</strong> GitHub Actions
+        </div>
+
+        <p>Website berhasil menampilkan halaman pengujian.</p>
+    </div>
+</body>
+</html>
