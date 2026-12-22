@@ -134,7 +134,7 @@ async function submitOrder(e) {
     try {
 
         const response = await fetch(
-            'http://3.82.253.81:5000/api/orders',
+            '/api/orders',
             {
                 method: 'POST',
                 headers: {
